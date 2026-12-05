@@ -1,4 +1,4 @@
-# ⚡ Wanted Optimizer Pro 1.1.5
+# ⚡ Wanted Optimizer Pro
 
 ### Optimize Your Windows. Clean Your System. Take Control.
 
