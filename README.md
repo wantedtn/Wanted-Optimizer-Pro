@@ -1,114 +1,125 @@
+# ⚡ Wanted Optimizer Pro 1.1.5
 
-<h1 align="center">WANTED OPTIMIZER PRO</h1>
+### Optimize Your Windows. Clean Your System. Take Control.
+
+**Wanted Optimizer Pro** is an advanced Windows optimization and system care application designed to help users manage their PC, clean unnecessary files, and customize Windows performance.
+
+From powerful cleaning tools to Windows performance tweaks and system management features, Wanted Optimizer Pro brings essential PC maintenance tools together in one modern interface.
+
+**Part of the Wanted software family**, alongside Wanted RAM Cleaner and Wanted Uninstaller Pro.
+
+<img width="1389" height="868" alt="image" src="https://github.com/user-attachments/assets/3234738a-3300-4d43-87fd-4a39249204da" />
+
+---
+
+## ✨ Features
+
+### 🧹 Temporary Files & Cache Cleaner
+
+- Scan temporary files in `%TEMP%` and Windows `Temp`.
+- Identify unnecessary temporary data.
+- Review detected files before cleaning.
+- See cleanup results and recovered storage space.
+
+### 🔍 Advanced Deep Scan
+
+- Perform a deeper scan for unnecessary files and application leftovers.
+- Detect GPU shader caches.
+- Find Windows logs and crash dumps.
+- Discover caches belonging to installed applications, including Steam and Logitech G HUB.
+- Review scan results before selecting items for cleanup.
+- Use the redesigned PC Manager-style interface to manage cleaning.
+
+### ⚡ Windows Performance Tweaks
+
+- Access Windows optimization and performance settings.
+- Apply supported performance tweaks.
+- Manage available system configurations from one interface.
+- Review tweak descriptions before applying changes.
+
+### 💾 RAM Management
+
+- Monitor memory usage through the dashboard.
+- View RAM usage and memory statistics.
+- Access memory management tools.
+
+### 🖥️ System Care & Management
+
+- Access essential Windows management tools.
+- Manage supported system settings.
+- Keep important PC maintenance functions organized in one place.
+
+### 🎨 Modern Dashboard
+
+- Modern dark interface with a professional design.
+- Clear navigation and organized sections.
+- Responsive controls and interactive performance indicators.
+- Smooth animations and improved interface responsiveness.
+- Consistent Wanted software branding.
+
+### 🔒 Safety and Control
+
+- Review cleanup selections before removing files.
+- Protect personal browser data such as sign-ins, browsing history and saved form text.
+- Clearly present available optimization actions.
+- Keep users in control of system changes.
+
+### 🌍 More Features
+
+- Built-in Update Center.
+- Modern Windows application experience.
+- Designed for Windows 10 and Windows 11.
+
+---
+
+## 💻 System Requirements
+
+- Windows 10 or Windows 11.
+- 64-bit Windows.
+- Administrator permissions for operations that require them.
+- Microsoft Edge WebView2 Runtime.
+- License key.
+
+---
+
+## ⚠️ Important Notes
+
+Always download Wanted Optimizer Pro from the official GitHub Releases page. Review system changes before applying them and make sure you understand their effects.
+
+---
+
+## 🐛 Found a Bug?
+
+Your feedback helps improve Wanted Optimizer Pro.
+
+- [Report a Bug on GitHub](https://github.com/wantedtn/Wanted-Optimizer-Pro/issues)
+- Report issues through our Discord community.
+
+---
+
+## 🚀 Explore the Wanted Family
 
 <p align="center">
-  <strong>Take Control of Your Windows Experience.</strong>
-  <br>
-  Advanced Windows Optimization, Performance Tuning & System Management.
+  <a href="https://github.com/wantedtn/Wanted-Ram-Cleaner">
+    <img src="https://img.shields.io/badge/💾_CHECK_OUT-Wanted_RAM_Cleaner-20A464?style=for-the-badge" alt="Check out Wanted RAM Cleaner">
+  </a>
+  <a href="https://github.com/wantedtn/Wanted-Uninstaller-Pro">
+    <img src="https://img.shields.io/badge/🗑️_CHECK_OUT-Wanted_Uninstaller_Pro-FF334F?style=for-the-badge" alt="Check out Wanted Uninstaller Pro">
+  </a>
 </p>
-<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/7e616abf-b1e5-40e3-865e-094daaae6c58" />
 
----
+## 📥 Download
 
-## About
+<a href="https://github.com/wantedtn/Wanted-Optimizer-Pro/releases">
+  <img src="https://img.shields.io/badge/DOWNLOAD-LATEST_RELEASE-1677FF?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Release">
+</a>
 
-**Wanted Optimizer Pro** is a Windows desktop application designed to give users greater control over their PC's performance, configuration, and maintenance.
-
-Built with a focus on usability, functionality, and a modern interface, it brings essential Windows optimization and system management tools together in one place.
-
-Whether you're a gamer, power user, or someone who simply wants better control over their computer, Wanted Optimizer Pro aims to make Windows system management more accessible.
-
-## Features
-
-### System Optimization
-Manage supported Windows settings and optimization tweaks through a centralized interface.
-
-### PC Maintenance
-Access system maintenance and cleanup tools designed to help manage unnecessary files and system resources.
-
-### Registry Management
-Inspect supported registry entries and manage eligible startup-related entries within the application's supported security boundaries.
-
-### System Analysis
-Access system information and diagnostic tools to better understand your PC configuration.
-
-### Gaming-Oriented Experience
-A streamlined interface designed with PC users and gamers in mind.
-
-### Modern User Interface
-A custom dark interface with crimson accents, smooth transitions, and a focus on usability.
-
-### English & Arabic
-Multilingual interface support with English and Arabic localization.
-
----
-
-
-
-## Compatibility
-
-| Requirement | Details |
-|---|---|
-| Operating System | Windows 10 / Windows 11 |
-| Architecture | Verify supported architecture in the release |
-| Application Type | Desktop Application |
-| Internet | Required for online license verification |
-| Cost | 100% Free |
-
-Check the release notes for the exact system requirements and installation instructions.
-
-## Installation
-
-1. Visit the [Releases](https://github.com/wantedtn/Wanted-Optimizer-Pro/releases) page.
-2. Download the latest official installer.
-3. Run the installer.
-4. Follow the installation instructions.
-5. Launch Wanted Optimizer Pro.
-
-Internet access is required for the application's online activation and license verification.
-
-## Free to Use
-
-No purchase is required to use the software. Follow the application's activation instructions to complete online registration.
-
-## Community & Support
-
-Have a question, found a bug, or want to suggest an improvement?
-
-- **Discord:** [Join our community](https://discord.gg/JzfZKpEZdY)
-
-## Development
-
-Wanted Optimizer Pro is continuously evolving.
-
-Development priorities include:
-
-- Improving reliability and compatibility.
-- Expanding supported system-management capabilities.
-- Improving the user experience.
-- Strengthening error handling and verification.
-- Refining English and Arabic localization.
-
-Check the repository and release notes for the latest development status.
-
-## Disclaimer
-
-Wanted Optimizer Pro provides tools for managing supported Windows settings and system operations.
-
-System modifications can affect Windows behavior. Review the purpose of an operation before applying it, and maintain appropriate backups of important personal data.
-
-The application does not guarantee performance improvements on every PC. Results depend on hardware, Windows configuration, drivers, and individual system conditions.
-
-## License
-
-See the repository's license file for applicable terms.
+Download the latest version from the official GitHub Releases page.
 
 ---
 
 <p align="center">
-  <strong>WANTED OPTIMIZER PRO</strong>
+  **WANTED SOFTWARE**
   <br>
-  Take Control of Your Windows Experience.
-  <br><br>
-  Made for Windows users who want more control over their PCs.
+  One Family. More Control. Better Windows Experience.
 </p>
