@@ -22,7 +22,7 @@ From powerful cleaning tools to Windows performance tweaks and system management
 </a>
 </p>
 
-<img width="1389" height="868" alt="image" src="https://github.com/user-attachments/assets/3234738a-3300-4d43-87fd-4a39249204da" />
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/d51969c5-a7b3-48d2-ba3d-daa6b72363c2" />
 
 ---
 
