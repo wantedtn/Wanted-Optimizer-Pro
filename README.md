@@ -1,5 +1,5 @@
 # ⚡ Wanted Optimizer Pro
-<img width="1920" height="1200" alt="Untitled-2" src="https://github.com/user-attachments/assets/13bbcf07-264c-4cc9-bdc1-d36093305838" />
+<img width="3200" height="3424" alt="optimizer" src="https://github.com/user-attachments/assets/bb2c4a94-f499-4e04-8030-ecca6db57aff" />
 
 ### Optimize Your Windows. Clean Your System. Take Control.
 
@@ -167,4 +167,3 @@ Your feedback helps improve Wanted Optimizer Pro.
 <p align="center">
   <strong>WANTED SOFTWARE</strong><br>
   One Family. More Control. Better Windows Experience.
-</p><img width="1920" height="1200" alt="Untitled-2" src="https://github.com/user-attachments/assets/6b461d72-c258-48f2-a5f1-4be399e4688e" />
