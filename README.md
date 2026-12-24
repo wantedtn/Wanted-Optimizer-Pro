@@ -1,5 +1,5 @@
 # ⚡ Wanted Optimizer Pro
-<img width="3200" height="3424" alt="optimizer" src="https://github.com/user-attachments/assets/bb2c4a94-f499-4e04-8030-ecca6db57aff" />
+<img width="3200" height="3424" alt="optim" src="https://github.com/user-attachments/assets/36c6e11a-d899-4430-9055-46d5a560e00e" />
 
 ### Optimize Your Windows. Clean Your System. Take Control.
 
